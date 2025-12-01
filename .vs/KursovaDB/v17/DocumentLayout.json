@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Programming\\Csharp\\KursovaDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{874916C9-5353-4154-895D-EC61CB278E57}|KursovaDB\\KursovaDB.csproj|g:\\programming\\csharp\\kursovadb\\kursovadb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{874916C9-5353-4154-895D-EC61CB278E57}|KursovaDB\\KursovaDB.csproj|solutionrelative:kursovadb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Programming\\Csharp\\KursovaDB\\KursovaDB\\Program.cs",
+              "RelativeDocumentMoniker": "KursovaDB\\Program.cs",
+              "ToolTip": "G:\\Programming\\Csharp\\KursovaDB\\KursovaDB\\Program.cs",
+              "RelativeToolTip": "KursovaDB\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T23:09:10.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
