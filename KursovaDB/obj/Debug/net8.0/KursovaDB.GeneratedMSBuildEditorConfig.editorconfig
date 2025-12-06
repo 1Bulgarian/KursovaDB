@@ -9,41 +9,61 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = KursovaDB
 build_property.RootNamespace = KursovaDB
-build_property.ProjectDir = G:\Programming\Csharp\KursovaDB\KursovaDB\
+build_property.ProjectDir = /mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = G:\Programming\Csharp\KursovaDB\KursovaDB
+build_property.MSBuildProjectDirectory = /mnt/storage/Programming/Csharp/KursovaDB/KursovaDB
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/Home/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/_ValidationScriptsPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/VotingOptions/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVm90aW5nT3B0aW9ucy9DcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/VotingOptions/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVm90aW5nT3B0aW9ucy9EZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = b-zwk5qr30mz
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/VotingOptions/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVm90aW5nT3B0aW9ucy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/VotingOptions/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVm90aW5nT3B0aW9ucy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/VotingOptions/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVm90aW5nT3B0aW9ucy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/mnt/storage/Programming/Csharp/KursovaDB/KursovaDB/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-gpuhpkecm5
